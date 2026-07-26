@@ -20,10 +20,15 @@ SecondBrainAI remembers and answers.
 - TypeScript
 - Vite
 
+start :- npm run dev
+
 ### Backend
 
 - Python
 - FastAPI
+
+start :-   1. source .venv/bin/activate
+           2. uvicorn app.main:app --reload  
 
 ### Database
 
